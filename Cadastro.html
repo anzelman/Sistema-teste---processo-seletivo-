@@ -1,0 +1,272 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+	<link rel="stylesheet" href="resources/css/bootstrap.min.css">
+	<script src="resources/js/jquery.min.js"></script>
+	<script src="resources/js/bootstrap.min.js"></script>
+
+
+<style>
+
+   
+}
+    .navbar-collapse collapse {
+	    background: transparent;
+	   
+	
+	}
+    .cabecalho{
+	   
+         min-height: 200px;
+		
+	}
+	
+	.container-fluid {
+	        background: transparent;
+            height: 140px; 	
+			border: none;
+	
+	}
+	.navbar navbar-default {
+	    
+	    background: transparent;
+		height: -10px;
+		margin-top: 100px;
+	}
+	.navbar{
+	        
+	        background: transparent;
+	        height: 150px;
+	        margin-top: -10px;
+			margin-right: 10px;
+			border: none;
+	
+	}
+	
+   	div {
+	        background: transparent;
+            padding: 10px;
+            
+			
+        }
+	input[type=text], textarea, select {
+            font: 14px Calibri;
+            width: 55%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }	
+    input[type=button]{ 
+            font: 16px Calibri;
+            width: auto;
+            float: right;
+            cursor: pointer;
+            padding: 5px;
+			
+        }
+		
+	button:hover {
+        
+		background-color: #663399;
+		transform: scale(1.05);
+		color: white
+
+    }	
+		
+	
+	
+	.area_cadastro {
+	   margin-top: 5%;
+	   background-color: #F5F5F5;
+	   border-radius: 10px;
+	   
+	}
+	
+	.Salvar {
+	  height: 10%;
+	  width: 720px;
+	}
+	.bt_salvar{
+	     
+		 margin-left: 40px;
+	     height: 30px;
+	     background-color: #f9f5fd;
+		 transition: all 0.3s ease;
+		 border: none;
+		 cursor: pointer;
+		 border-radius: 8px;
+		 box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+		 color: black;
+	}
+	
+	.bt_salvar:hover {
+	    background-color: #663399;
+		transform: scale(1.05);
+		color: white
+	
+	}
+	
+	h2 {
+	    color: white;
+	    padding: 10px;
+	    background-color: #663399;
+		border-radius: 20px;
+		margin-left: -4px;
+		margin-top: 1%;
+	}
+	
+	h4 {
+	    color: #663399;
+	}
+	
+	.login{
+	    margin-left: -150%;
+	    font: 14px Calibri;
+	    width: 98%;
+		padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;	
+	}
+	
+	.senha{
+	    margin-top: -35%;
+		margin-left: -50%;
+	    font: 14px Calibri;
+	    width: 98%;
+		padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;	
+	}
+	
+	.bt_logar {
+	    margin-top:-45%;
+	    margin-left:-10%;
+	    width: 98%;
+		padding: 15px;
+        
+	}
+	
+</style>
+</head>
+<body>
+    <div class="cabecalho">
+	<nav class="navbar navbar-default">
+	    <div class="container-fluid">
+		    <div class="navbar-header">
+			    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+				    <span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+                <h2>Sistem Log</h2>
+            </div>
+			
+            <div id="navbar" class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+				    <li>
+                        <a href="Cadastro.html">Início</a>
+                    </li>
+                    <li>
+                        <a href="vendas.html">Rotas Entregues</a>
+                    </li>
+                    <li>
+                        <a href="ClientesCadastrados.html">Clientes</a>
+                    </li>
+					<li>
+                        <a href="ProdutosCadastrados.html">Produtos</a>
+                    </li>
+					<li>
+                        <a href="FornecedoresCadastrados.html">Fornecedores</a>
+                    </li>
+					<li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+						   Cadastros <span class="caret"></span>
+						</a>
+						<ul class="dropdown-menu" role="menu">
+						
+                        <li>
+                            <a href="Produtos.html">Produtos</a>
+                        </li>							
+						<li class="divider"></li>
+                        <li>
+                            <a href="Entregas.html">Entregas</a>
+                        </li>		
+                        <li class="divider"></li>
+                        <li>
+                            <a href="Fornecedores.html">Fornecedores</a>
+                        </li>													
+							
+						</ul>
+                    </li>
+					</ul>
+					<!-- Menu direito -->
+                    <ul class="nav navbar-nav navbar-right">
+                     <div>
+                         <input class="login" type="email" id="txtLogin" placeholder="Login" />
+                    </div>
+					<div>
+                         <input class="senha" type="password" id="txtSenha" placeholder="Senha" />
+                    </div>
+                     <div class="bt_logar">
+                         <input class="bt_salvar" type="button" id="bt" value="Logar" onclick="Salvar()" />
+                     </div>
+                   </ul>
+					
+				</div> 	
+				</nav>
+						
+
+       											
+
+	<div class="area_cadastro">
+	
+        <div>
+		    <h4>Ainda não possui uma conta? Cadastre-se aqui!</h4>
+
+        </div>		
+		<div>
+            <input type="text" id="txtName" placeholder="Nome Completo" />
+        </div>
+        <div>
+            <input type="text" id="txtEmpresa" placeholder="Nome Empresa" />
+        </div>
+        <div>
+            <input type="text" id="txtEmail" placeholder="E-mail" />
+        </div>	
+        <div>
+            <select id="SelEstado">
+                <option selected value="">-- Estado - UF --</option>
+                <option value="Rio de Janeiro - RJ">Rio de Janeiro - RJ</option>
+                <option value="São Paulo - SP">São Paulo - SP</option>
+                <option value="Paraná - PR">Paraná - PR</option>
+				<option value="Espírito Santo - ES">Espírito Santo - ES</option>
+                <option value="Santa Catarina - SC">Santa Catarina - SC</option>
+            </select>
+        </div>		
+        <div class="Salvar">
+            <input class="bt_salvar" type="button" id="bt" value="Crie sua conta" onclick="Salvar()" />
+        </div>
+	</div>
+	
+	<script>
+		function Salvar()
+		{
+		//pegando variaveis 
+		
+    	var name = document.getElementById('txtName').value;
+        var empresa = document.getElementById('txtEmpresa').value;
+        var email = document.getElementById('txtEmail').value;
+        var estado = document.getElementById('SelEstado').value;
+              
+        var data = 
+            ' as informações abaixo estao corretas? \r Name: ' + name + ' \r\n ' + 
+            'Empresa: ' + empresa + ' \r\n ' + 
+            'Email: ' + email + ' \r\n ' + 
+            'Estado: ' + estado + ' \r\n ';
+        confirm(data);
+		}
+	</script>
+	
+</body>
+</html>

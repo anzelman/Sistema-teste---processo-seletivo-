@@ -1,0 +1,412 @@
+<head>
+<html>
+    <meta charset="UTF-8">
+	<link rel="stylesheet" href="resources/css/bootstrap.min.css">
+	<script src="resources/js/jquery.min.js"></script>
+	<script src="resources/js/bootstrap.min.js"></script>
+
+
+<style>
+
+   
+}
+    .navbar-collapse collapse {
+	    background: transparent;
+	   
+	
+	}
+    .cabecalho{
+	   
+         min-height: 200px;
+		
+	}
+	
+	.container-fluid {
+	        background: transparent;
+            height: 140px; 	
+			border: none;
+	
+	}
+	.navbar navbar-default {
+	    
+	    background: transparent;
+		height: -10px;
+		margin-top: 100px;
+	}
+	.navbar{
+	        
+	        background: transparent;
+	        height: 150px;
+	        margin-top: -10px;
+			margin-right: 10px;
+			border: none;
+	
+	}
+	
+   	div {
+	        background: transparent;
+            padding: 10px;
+            
+			
+        }
+	input[type=text], textarea, select {
+            font: 17px Calibri;
+            width: 40%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }	
+    input[type=button]{ 
+            font: 17px Calibri;
+            width: auto;
+            float: right;
+            cursor: pointer;
+            padding: 5px;
+			
+        }
+		
+	button:hover {
+        
+		background-color: #663399;
+		transform: scale(1.05);
+		color: white
+
+    }	
+		
+	
+	
+	.area_cadastro {
+	   margin-top: 5%;
+	   background-color: #F5F5F5;
+	   border-radius: 10px;
+	   
+	}
+	
+	.Salvar {
+	  height: 10%;
+	  width: 530px;
+	}
+	.bt_salvar{
+	     
+		 margin-left: 40px;
+	     height: 30px;
+	     background-color: #f9f5fd;
+		 transition: all 0.3s ease;
+		 border: none;
+		 cursor: pointer;
+		 border-radius: 8px;
+		 box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+		 color: black;
+	}
+	
+	.bt_salvar:hover {
+	    background-color: #663399;
+		transform: scale(1.05);
+		color: white
+	
+	}
+	
+	h2 {
+	    color: white;
+	    padding: 10px;
+	    background-color: #663399;
+		border-radius: 20px;
+		margin-left: -4px;
+		margin-top: 1%;
+	}
+	
+	h4 {
+	    color: #663399;
+	}
+	
+</style>
+</head>
+<body>
+    <div class="cabecalho">
+	<nav class="navbar navbar-default">
+	    <div class="container-fluid">
+		    <div class="navbar-header">
+			    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+				    <span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+                <h2>Sistem Log</h2>
+            </div>
+			
+            <div id="navbar" class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+				    <li>
+                        <a href="Cadastro.html">Início</a>
+                    </li>
+                    <li>
+                        <a href="vendas.html">Rotas Entregues</a>
+                    </li>
+                    <li>
+                        <a href="ClientesCadastrados.html">Clientes</a>
+                    </li>
+					<li>
+                        <a href="ProdutosCadastrados.html">Produtos</a>
+                    </li>
+					<li>
+                        <a href="FornecedoresCadastrados.html">Fornecedores</a>
+                    </li>
+					<li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+						   Cadastros <span class="caret"></span>
+						</a>
+						<ul class="dropdown-menu" role="menu">
+						
+                        <li>
+                            <a href="Produtos.html">Produtos</a>
+                        </li>							
+						<li class="divider"></li>
+                        <li>
+                            <a href="Entregas.html">Entregas</a>
+                        </li>		
+                        <li class="divider"></li>
+                        <li>
+                            <a href="Fornecedores.html">Fornecedores</a>
+                        </li>													
+						
+						</ul>
+                    </li>
+					</ul>
+					
+					 <!-- Menu direito -->
+                    <ul class="nav navbar-nav navbar-right">
+                     <li>
+                        <p class="navbar-text">Logado como: Fulano</p>
+                     </li>
+                     <li>
+                        <a href="Cadastro.html">Sair</a>
+                     </li>
+                    </ul>
+					
+				</div> 	
+				</nav>
+						
+
+       											
+
+	<div class="panel panel-default">
+			<div class="panel-heading">
+				<h3 class="panel-title text-center">CONTROLE DE ESTOQUE</h3>
+			</div>
+			
+			<div class="panel-body">
+				<a  data-toggle="modal" data-target="#myModal" class="btn btn-primary">
+					<span class="glyphicon glyphicon-plus" aria-hidden="true"></span> Novo
+				</a>	
+				<div class="table-responsive">
+					<table id="ListaCadastro" class="table table-striped table-hover">
+						<thead>
+							<tr>
+								<th>Nome Produto</th>
+								<th>Nome Fornecedor</th>
+								<th>Quantidade</th>
+								<th>Tipo de Produto</th>
+								<th>Movimentação</th>
+								<th>Ações</th>
+							</tr>
+						</thead>
+						<tbody>
+                     </tbody>
+					</table>
+				</div>
+			
+	
+	<nav class="text-center">
+	    <ul class="pagination">
+		  <li>
+		    <a href="#" aria-label="Previous">
+			  <span aria-hidden="true">&laquo;</span>
+			</a>
+          </li>
+          <li><a href="#">1</a></li>
+          <li><a href="#">2</a></li>
+          <li><a href="#">3</a></li>
+          <li><a href="#">4</a></li>
+          <li><a href="#">5</a></li>		
+          <li>		  
+		       <a href="#" aria-label="Next">
+			      <span aria-hidden="true">&raquo;</span>
+				</a>
+           </li>
+        </ul>
+    </nav>		
+	</div>
+   </div>
+  </div>
+  
+    <div class="container">
+		<div class="modal fade" id="myModal" role="dialog">
+			<div class="modal-dialog">
+				<div class="panel panel-default">
+					<div class="panel-heading">
+						<h3 class="panel-title text-center">CADASTRO DE PRODUTO</h3>
+					</div>
+					
+					<div class="panel-body">
+						<form action="#" class="form-horizontal">
+							<fieldset>
+								<legend>Dados Pessoais</legend>
+								<div class="form-group">
+									<label for="NomeProduto" class="col-sm-2 control-label">Nome Produto</label>
+									<div class="col-sm-4">
+										<input type="text" class="form-control" id="produto">
+									</div>
+								</div>												
+								
+								<div class="form-group">
+									<label for="Fornecedor" class="col-sm-2 control-label">Fornecedor</label>
+									<div class="col-sm-4">
+										<input type="text" class="form-control" id="fornecedor">
+									</div>
+								
+								</div>
+								
+							</fieldset>
+							
+							<fieldset>
+								<legend>Contato</legend>
+								<div class="form-group">
+									<label for="Quantidade" class="col-sm-2 control-label">Quantidade</label>
+									<div class="col-sm-4">
+										<input type="number" class="form-control" id="quantidade">
+									</div>
+								
+								</div>
+								</div>
+							</fieldset>
+							
+							<fieldset>
+								<div class="form-group">
+									<label for="tipo" class="col-sm-2 control-label">Tipo</label>
+									<div class="col-sm-4">
+										<select class="form-control" name="uf" id="tipo">
+											<option selected value="">-- Tipo de Produto --</option>
+                <option value="BaixoGiro">Baixo Giro</option>
+                <option value="MedioGiro">Médio Giro</option>
+                <option value="AltoGiro">Alto Giro</option>
+				
+										</select>
+									</div>
+								</div>
+							</fieldset>
+							
+							<fieldset>
+								<div class="form-group">
+									<label for="Movimentação" class="col-sm-2 control-label">Movimentação</label>
+									<div class="col-sm-4">
+										<select class="form-control" name="uf" id="movimento">
+											<option selected value="">-- Movimentação --</option>
+                <option value="Entrada">Entrada</option>
+                <option value="Saída">Saída</option>
+                
+				
+										</select>
+									</div>
+								</div>
+							</fieldset>
+							
+							<button type="button" class="btn btn-primary" onclick="javascript:SalvarCadastro();">
+								<span class="glyphicon glyphicon-floppy-disk" aria-hidden="true"></span> Gravar
+							</button>
+						</form>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+  
+	<script>
+		
+function SalvarCadastro()
+{
+    var NomeProduto = $("#produto").val();
+    var NomeFornecedor = $("#fornecedor").val();
+    var Quantidade = $("#quantidade").val();
+    var Tipo = $("#tipo").val();
+	var Movimento = $("#movimento").val();
+    var validar = 1;
+
+    var data =
+        'As informações abaixo estão corretas?\n\n' +
+        'Produto: ' + NomeProduto + '\n' +
+        'Fornecedor: ' + NomeFornecedor + '\n' +
+        'Quantidade: ' + Quantidade + '\n' +
+        'Tipo: ' + Tipo + '\n' +
+		'Movimentação: ' + Movimento + '\n';
+
+    $(".form-control").css("background-color","");
+
+    if(NomeProduto == "")
+    {
+        alert("O campo CNPJ é obrigatório");
+        $("#produto").css("background-color","#f2dede");
+        validar = 0;
+    }
+
+    if(NomeFornecedor == "")
+    {
+        alert("O campo Nome é obrigatório");
+        $("#fornecedor").css("background-color","#f2dede");
+        validar = 0;
+    }
+	
+	if(Movimento == "")
+    {
+        alert("O campo Movimentação é obrigatório");
+        $("#movimento").css("background-color","#f2dede");
+        validar = 0;
+    }
+
+    if(validar == 1)
+    {
+        if(confirm(data))
+        {
+            AdicionarLinhaTabela(NomeProduto, NomeFornecedor, Quantidade, Tipo, Movimento);
+            LimparCamposForm();
+            $('#myModal').modal('hide');
+        }
+    }
+}
+
+function AdicionarLinhaTabela(NomeProduto, NomeFornecedor, Quantidade, Tipo, Movimento)
+{
+    var linhaNova =
+        '<tr id="Linha'+NomeProduto+'">' +
+            '<td>'+ NomeProduto +'</td>' +
+            '<td>'+ NomeFornecedor +'</td>' +
+            '<td>'+ Quantidade +'</td>' +
+            '<td>'+ Tipo +'</td>' +
+			'<td>'+ Movimento +'</td>' +
+            '<td>' +
+                '<button class="btn btn-danger btn-xs" onclick="RemoveLinha(\''+NomeProduto+'\')">' +
+                    '<span class="glyphicon glyphicon-trash"></span> Excluir' +
+                '</button>' +
+            '</td>' +
+        '</tr>';
+
+    $("#ListaCadastro tbody").prepend(linhaNova);
+}
+
+function LimparCamposForm()
+{
+    $("#produto").val("");
+    $("#fornecedor").val("");
+    $("#quantidade").val("");
+    $("#tipo").val("");
+	$("#movimento").val("");
+}
+
+function RemoveLinha(NomeProduto)
+{
+    $("#Linha" + NomeProduto).remove();
+}
+	</script>
+	
+</body>
+</html>   

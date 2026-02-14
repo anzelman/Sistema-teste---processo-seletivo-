@@ -1,0 +1,299 @@
+<head>
+<html>
+    <meta charset="UTF-8">
+	<link rel="stylesheet" href="resources/css/bootstrap.min.css">
+	<script src="resources/js/jquery.min.js"></script>
+	<script src="resources/js/bootstrap.min.js"></script>
+
+
+<style>
+
+   
+}
+    .navbar-collapse collapse {
+	    background: transparent;
+	   
+	
+	}
+    .cabecalho{
+	   
+         min-height: 200px;
+		
+	}
+	
+	.container-fluid {
+	        background: transparent;
+            height: 140px; 	
+			border: none;
+	
+	}
+	.navbar navbar-default {
+	    
+	    background: transparent;
+		height: -10px;
+		margin-top: 100px;
+	}
+	.navbar{
+	        
+	        background: transparent;
+	        height: 150px;
+	        margin-top: -10px;
+			margin-right: 10px;
+			border: none;
+	
+	}
+	
+   	div {
+	        background: transparent;
+            padding: 10px;
+            
+			
+        }
+	input[type=text], textarea, select {
+            font: 17px Calibri;
+            width: 40%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }	
+    input[type=button]{ 
+            font: 17px Calibri;
+            width: auto;
+            float: right;
+            cursor: pointer;
+            padding: 5px;
+			
+        }
+		
+	button:hover {
+        
+		background-color: #663399;
+		transform: scale(1.05);
+		color: white
+
+    }	
+		
+	
+	
+	.area_cadastro {
+	   margin-top: 5%;
+	   background-color: #F5F5F5;
+	   border-radius: 10px;
+	   
+	}
+	
+	.Salvar {
+	  height: 10%;
+	  width: 530px;
+	}
+	.bt_salvar{
+	     
+		 margin-left: 40px;
+	     height: 30px;
+	     background-color: #f9f5fd;
+		 transition: all 0.3s ease;
+		 border: none;
+		 cursor: pointer;
+		 border-radius: 8px;
+		 box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+		 color: black;
+	}
+	
+	.bt_salvar:hover {
+	    background-color: #663399;
+		transform: scale(1.05);
+		color: white
+	
+	}
+	
+	h2 {
+	    color: white;
+	    padding: 10px;
+	    background-color: #663399;
+		border-radius: 20px;
+		margin-left: -4px;
+		margin-top: 1%;
+	}
+	
+	h4 {
+	    color: #663399;
+	}
+	
+</style>
+</head>
+<body>
+    <div class="cabecalho">
+	<nav class="navbar navbar-default">
+	    <div class="container-fluid">
+		    <div class="navbar-header">
+			    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+				    <span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+                <h2>Sistem Log</h2>
+            </div>
+			
+            <div id="navbar" class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+				    <li>
+                        <a href="Cadastro.html">Início</a>
+                    </li>
+                    <li>
+                        <a href="vendas.html">Rotas Entregues</a>
+                    </li>
+                    <li>
+                        <a href="ClientesCadastrados.html">Clientes</a>
+                    </li>
+					<li>
+                        <a href="ProdutosCadastrados.html">Produtos</a>
+                    </li>
+					<li>
+                        <a href="FornecedoresCadastrados.html">Fornecedores</a>
+                    </li>
+					<li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+						   Cadastros <span class="caret"></span>
+						</a>
+						<ul class="dropdown-menu" role="menu">
+						
+                        <li>
+                            <a href="Produtos.html">Produtos</a>
+                        </li>							
+						<li class="divider"></li>
+                        <li>
+                            <a href="Entregas.html">Entregas</a>
+                        </li>		
+                        <li class="divider"></li>
+                        <li>
+                            <a href="Cadastro.html">Fornecedores</a>
+                        </li>	
+                        					
+						
+						</ul>
+                    </li>
+					</ul>
+					
+					 <!-- Menu direito -->
+                    <ul class="nav navbar-nav navbar-right">
+                     <li>
+                          <p class="navbar-text">Logado como: Fulano</p>
+                     </li>
+                     <li>
+                          <a href="#">Sair</a>
+                     </li>
+                   </ul>
+					
+				</div> 	
+				</nav>
+						
+
+       											
+
+	<div class="area_cadastro">
+	
+        <div>
+		    <h4>Cadastro de Fornecedores:</h4>
+
+        </div>		
+		<div>
+            <input type="text" id="txtNomeFornecedor" placeholder="Nome Fornecedor" />
+        </div>
+        <div>
+            <input type="text" id="txtCNPJ" placeholder="CNPJ Fornecedor" />
+        </div>
+        <div>
+            <input type="text" id="txtEmailFornecedor" placeholder="E-mail Fornecedor" />
+        </div>	
+        <div>
+            <select id="SelRegiao">
+                <option selected value="">-- Região - UF --</option>
+                <option value="Rio de Janeiro - RJ">Rio de Janeiro - RJ</option>
+                <option value="São Paulo - SP">São Paulo - SP</option>
+                <option value="Paraná - PR">Paraná - PR</option>
+				<option value="Espírito Santo - ES">Espírito Santo - ES</option>
+                <option value="Santa Catarina - SC">Santa Catarina - SC</option>
+				
+            </select>
+        </div>		
+        <div class="Salvar">
+            <input class="bt_salvar" type="button" id="bt" value="Cadastrar Fornecedor" onclick="Salvar()" />
+        </div>
+	</div>
+	
+	
+	<script>
+		function Salvar()
+		{
+		//pegando variaveis 
+		
+    	var nomeFornecedor = document.getElementById('txtNomeFornecedor').value;
+        var cnpjfornecedor = document.getElementById('txtCNPJ').value;
+        var emailFornecedor = document.getElementById('txtEmailFornecedor').value;
+        var regiao = document.getElementById('SelRegiao').value;
+              
+        var data = 
+            ' as informações abaixo estão corretas? \r Produto: ' + nomeFornecedor + ' \r\n ' + 
+            'Fornecedor: ' + cnpjfornecedor + ' \r\n ' + 
+            'Email: ' + emailFornecedor + ' \r\n ' + 
+            'Regiao: ' + regiao + ' \r\n ';
+        confirm(data);
+		}
+		
+		function SalvarCadastro()
+		{			
+			var NomeFornecedor = $("#nomeFornecedor").val();
+			var CnpjFornecedor = $("#cnpjfornecedor").val();
+			var Email= $("#emailfornecedor").val();
+			var Regiao= $("#regiao").val();
+			var validar = 1;
+			
+			if(Documento == "")
+			{
+				validar = 0;
+				alert('O campo documento é obrigatório');
+				$("#Documento").css("background-color", "red");
+			}
+			
+			if(Nome == "")
+			{
+				alert('O campo Nome é obrigatório');
+				$("#nome").css("background-color", "red");
+				validar = 0;
+			}
+			
+			if(validar == 1)
+			{
+				AdicionarLinhaTabela(NomeFornecedor, CnpjFornecedor, Email, Regiao);
+				LimparCamposForm();
+			}
+		}
+		function AdicionarLinhaTabela(NomeFornecedor, CnpjFornecedor, Email, Regiao)
+		{			
+			var linhaNova = '<tr id="Linha'+NomeFornecedor+'"><td>' 
+			linhaNova = NomeFornecedor + CnpjFornecedor +'</td><td>'+Nome+'</td><td>'+Email+'</td><td>'+Regiao+'</td><td><a href="#" onclick="javascript:UpdateUsuario('+NomeFornecedor+');"  class="btn btn-info"><span class="glyphicon glyphicon-edit" aria-hidden="true"></span> Editar</a><a href="#" onclick="javascript:RemoveLinha('+NomeFornecedor+');" class="btn btn-danger"><span class="glyphicon glyphicon-trash" aria-hidden="true"></span> Excluir</a></td></tr>';
+			
+			$("#ListaCadastro").prepend(linhaNova);
+			$('#myModal').modal().hide();
+		}
+        function LimparCamposForm()
+		{
+			$("#NomeFornecedor").val("");
+			$("#CnpjFornecedor").val("");
+			$("#Email").val("");
+			$("#Regiao").val("");
+		}
+		
+		function RemoveLinha(NomeFornecedor)
+		{
+			$('#Linha' + NomeFornecedor).remove();
+		}
+		
+
+		
+		
+	</script>
+	
+</body>
+</html>   

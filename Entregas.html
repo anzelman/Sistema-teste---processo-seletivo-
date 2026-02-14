@@ -1,0 +1,255 @@
+<head>
+<html>
+    <meta charset="UTF-8">
+	<link rel="stylesheet" href="resources/css/bootstrap.min.css">
+	<script src="resources/js/jquery.min.js"></script>
+	<script src="resources/js/bootstrap.min.js"></script>
+
+
+<style>
+
+   
+
+    .navbar-collapse collapse {
+	    background: transparent;
+	   
+	
+	}
+    .cabecalho{
+	   
+         min-height: 180px;
+		
+	}
+	
+	.container-fluid {
+	        background: transparent;
+            height: 140px; 	
+			border: none;
+	
+	}
+	.navbar navbar-default {
+	    
+	    background: transparent;
+		height: -10px;
+		margin-top: 100px;
+	}
+	.navbar{
+	        
+	        background: transparent;
+	        height: 150px;
+	        margin-top: -10px;
+			margin-right: 10px;
+			border: none;
+	
+	}
+	
+   	div {
+	        background: transparent;
+            padding: 10px;
+            
+			
+        }
+	input[type=text], textarea, select {
+            font: 14px Calibri;
+            width: 40%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }	
+    input[type=button]{ 
+            font: 14px Calibri;
+            width: auto;
+            float: right;
+            cursor: pointer;
+            padding: 5px;
+			
+        }
+		
+	button:hover {
+        
+		background-color: #663399;
+		transform: scale(1.05);
+		color: white
+
+    }	
+		
+	
+	
+	.area_cadastro {
+	   margin-top: 5%;
+	   background-color: #F5F5F5;
+	   border-radius: 10px;
+	   padding: 10px;
+	   
+	}
+	
+	.Salvar {
+	  height: 10%;
+	  width: 520px;
+	}
+	.bt_salvar{
+	     
+		 margin-left: 40px;
+	     height: 30px;
+	     background-color: #f9f5fd;
+		 transition: all 0.3s ease;
+		 border: none;
+		 cursor: pointer;
+		 border-radius: 8px;
+		 box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+		 color: black;
+	}
+	
+	.bt_salvar:hover {
+	    background-color: #663399;
+		transform: scale(1.05);
+		color: white
+	
+	}
+	
+	h2 {
+	    color: white;
+	    padding: 10px;
+	    background-color: #663399;
+		border-radius: 20px;
+		margin-left: -4px;
+		margin-top: 1%;
+	}
+	
+	h4 {
+	    color: #663399;
+	}
+	
+</style>
+</head>
+<body>
+    <div class="cabecalho">
+	<nav class="navbar navbar-default">
+	    <div class="container-fluid">
+		    <div class="navbar-header">
+			    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+				    <span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+                <h2>Sistem Log</h2>
+            </div>
+			
+            <div id="navbar" class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+				    <li>
+                        <a href="Cadastro.html">Início</a>
+                    </li>
+                    <li>
+                        <a href="vendas.html">Rotas Entregues</a>
+                    </li>
+                    <li>
+                        <a href="ClientesCadastrados.html">Clientes</a>
+                    </li>
+					<li>
+                        <a href="ProdutosCadastrados.html">Produtos</a>
+                    </li>
+					<li>
+                        <a href="FornecedoresCadastrados.html">Fornecedores</a>
+                    </li>
+					<li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+						   Cadastros <span class="caret"></span>
+						</a>
+						<ul class="dropdown-menu" role="menu">
+						
+                        <li>
+                            <a href="Produtos.html">Produtos</a>
+                        </li>							
+						<li class="divider"></li>
+                        <li>
+                            <a href="Cadastro.html">Home</a>
+                        </li>		
+                        <li class="divider"></li>
+                        <li>
+                            <a href="Fornecedores.html">Fornecedores</a>
+                        </li>													
+						
+						</ul>
+                    </li>
+					</ul>
+					
+					 <!-- Menu direito -->
+                   <ul class="nav navbar-nav navbar-right">
+                     <li>
+                        <p class="navbar-text">Logado como: Fulano</p>
+                     </li>
+                     <li>
+                        <a href="Cadastro.html">Sair</a>
+                     </li>
+                  </ul>
+					
+				</div> 	
+				</nav>
+						
+
+       											
+
+	<div class="area_cadastro">
+	
+        <div>
+		    <h4>Cadastro Entregas PDV</h4>
+
+        </div>		
+		<select id="SelCliente">
+                <option selected value="">-- Selecione o Cliente --</option>
+                <option value="ListaCadastroCliente">Selecione o Cliente</option>
+                
+				
+            </select>
+        <div>
+            <select id="SelProduto">
+                <option selected value="">-- Selecione o Produto --</option>
+                <option value="ListaCadastroProduto">Selecione o Produto</option>
+                
+				
+            </select>
+        <div>
+            <select id="SelFornecedor">
+                <option selected value="">-- Selecione o Fornecedor --</option>
+                <option value="ListaCadastroFornecedor">Selecione o Fornecedor</option>
+                
+				
+            </select>
+        <div>
+            <select id="SelRota">
+                <option selected value="">-- Selecione a Rota --</option>
+                <option value="Curta">Rota Curta - até 20 km</option>
+                <option value="Média">Rota Média - de 21 à 40 km</option>
+                <option value="Longa">Rota Longa - maior que 40 km</option>
+				
+            </select>
+        </div>		
+        <div class="Salvar">
+            <input class="bt_salvar" type="button" id="bt" value="Cadastrar Entrega" onclick="Salvar()" />
+        </div>
+	</div>
+	
+	<script>
+		function Salvar()
+		{
+		//pegando variaveis 
+		
+		var data = datetime('dd/mm/yyyy').value;
+    	var cliente = document.getElementById('txtCliente').value;
+        var quantidade = document.getElementById('txtQuantidade').value;
+        var valornf = document.getElementById('txtValornf').value;
+        var rota = document.getElementById('SelRota').value;
+              
+        var data = 
+            ' as informações abaixo estao corretas? \r Nome Cliente: ' + cliente + ' \r\n ' + 
+            'Quantidade: ' + quantidade + ' \r\n ' + 
+            'Valor NF: ' + valornf + ' \r\n ' + 
+            'Estado: ' + rota + ' \r\n ';
+        confirm(data);
+		}
+	</script>
+	
+</body>
+</html>   
